@@ -24202,6 +24202,13 @@
     "slug": "cert_oystershell",
     "tradeable": true
   },
+  "4087": {
+    "category": "equipment",
+    "cost": 270000,
+    "name": "Dragon platelegs",
+    "slug": "dragon_platelegs",
+    "tradeable": true
+  },
   "409": {
     "category": "junk",
     "cost": 5,
